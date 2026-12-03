@@ -1,0 +1,10 @@
+# FEBio output and run files (large; regenerate by running the .feb inputs)
+*.xplt
+*.log
+*.dmp
+*.out
+*.txt.bak
+
+# OS files
+.DS_Store
+Thumbs.db
